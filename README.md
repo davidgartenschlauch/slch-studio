@@ -1,8 +1,9 @@
-# SLCH Studio
+# SLCH Studio – Update-Dateien
 
-Editor für FiveM Kleidung: Datenbank mit 3D-Vorschau, Editor und FiveM-fertiger Export.
+Dieses Repository liefert nur die Auto-Update-Dateien für die App SLCH Studio:
 
-- Webseite: https://davidgartenschlauch.github.io/slch-studio/
-- Download: https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio-Setup.exe
+- `docs/latest.json` – aktuelle Version und Signatur
+- `docs/downloads/SLCH-Studio.exe` – Programmdatei für das Auto-Update
+- `docs/downloads/SLCH-Studio-Setup.zip` – Setup für Neuinstallationen
 
-Dieses Repository enthält nur die fertigen Programmdateien und die Startseite (Ordner `docs`). Es liegt kein Quellcode und kein Schlüssel darin.
+Shop, App-Seite, Konto und Admin liegen auf https://www.slchstudio.com/
