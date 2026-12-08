@@ -114,7 +114,7 @@ The details of the Premium plan and its price are on the shop page: **[slchstudi
 
 ## Account & Premium
 
-SLCH Studio uses **Discord** for sign-in. Click *Log in with Discord*, confirm in your browser and you are back in the app – no extra password. The app can also be used without logging in with the free features.
+SLCH Studio uses **Discord** for sign-in. Click *Log in with Discord*, confirm in your browser and you are back in the app – no extra password. Logging in also adds you once to our SLCH Studio Discord server (you can leave it any time). Logging in also adds you once to our SLCH Studio Discord server (you can leave it any time). The app can also be used without logging in with the free features.
 
 Premium is bought through **Tebex** in the shop and is linked to your Discord account. Please do not share your account or licence.
 
