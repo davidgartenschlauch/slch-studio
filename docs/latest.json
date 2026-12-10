@@ -1,6 +1,6 @@
 {
-  "version": "1.5.10",
+  "version": "1.5.11",
   "url": "https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio.exe",
-  "sig": "p1zJEHGVTBc5vjvqfrmd1Z8IVDHuqaXPUCKXCollg+s/Edhf7g0eLthX4CyNXK7clCpFmDyqRHiz4OF9kxH0Cw==",
-  "notes": "Eigenes App-Fenster mit eigener Fensterleiste und SLCH-Symbol."
+  "sig": "FU2ozf4Jzmnj+5GvK8WYGaGdgdgqnS/6bso1ORpq7oZw5si7BWZgebk5knwmuJBJzmWFH7+TyWQiuhkJCVHADw==",
+  "notes": "Texturen werden in 2048x2048 gespeichert; eigene Fensterleiste."
 }
