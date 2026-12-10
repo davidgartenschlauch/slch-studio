@@ -12,7 +12,7 @@ Browse your clothing files in 3D, edit textures and ship a finished FiveM resour
 [![Languages](https://img.shields.io/badge/languages-English%20%7C%20Deutsch-3b82f6?style=for-the-badge)](#features)
 [![Login](https://img.shields.io/badge/login-Discord-5865f2?style=for-the-badge)](#account--premium)
 
-[**Download**](https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio-Setup.zip) · [**Website & Shop**](https://www.slchstudio.com) · [**Imprint**](https://www.slchstudio.com/impressum.html) · [**Privacy**](https://www.slchstudio.com/datenschutz.html)
+[**Download**](https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio.zip) · [**Website & Shop**](https://www.slchstudio.com) · [**Imprint**](https://www.slchstudio.com/impressum.html) · [**Privacy**](https://www.slchstudio.com/datenschutz.html)
 
 </div>
 
@@ -114,7 +114,7 @@ The details of the Premium plan and its price are on the shop page: **[slchstudi
 
 ## Account & Premium
 
-SLCH Studio uses **Discord** for sign-in. Click *Log in with Discord*, confirm in your browser and you are back in the app – no extra password. Logging in also adds you once to our SLCH Studio Discord server (you can leave it any time). Logging in also adds you once to our SLCH Studio Discord server (you can leave it any time). The app can also be used without logging in with the free features.
+SLCH Studio uses **Discord** for sign-in. Click *Log in with Discord*, confirm in your browser and you are back in the app – no extra password. The app can also be used without logging in with the free features.
 
 Premium is bought through **Tebex** in the shop and is linked to your Discord account. Please do not share your account or licence.
 
@@ -125,7 +125,7 @@ Premium is bought through **Tebex** in the shop and is linked to your Discord ac
 | | |
 |---|---|
 | **OS** | Windows 10 or Windows 11, 64-bit |
-| **Display engine** | Microsoft Edge WebView2 (included in current Windows versions) |
+| **Browser engine** | Microsoft Edge (included in Windows 10/11) or Google Chrome |
 | **GPU** | Any GPU with WebGL support |
 | **Internet** | Needed for login, the licence check and updates |
 
@@ -133,12 +133,13 @@ Premium is bought through **Tebex** in the shop and is linked to your Discord ac
 
 ## Installation
 
-1. [Download the setup](https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio-Setup.zip).
-2. Right-click the ZIP → **Properties** → tick **Unblock** → **OK**.
-3. Extract it and run the setup.
-4. Start **SLCH Studio**, log in with Discord (or continue without logging in) and pick your language.
+1. [Download SLCH-Studio.zip](https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio.zip).
+2. Right-click the ZIP → **Extract all**.
+3. Start **SLCH-Studio.exe**, log in with Discord (or continue without logging in) and pick your language.
 
-> **Windows SmartScreen:** new apps can trigger an "Unrecognized app" warning. Click **More info → Run anyway**.
+> **Browser or Windows warning:** new apps can trigger an "uncommon download" or "Unrecognized app" warning. In Chrome click **Keep**; in Windows click **More info → Run anyway**.
+
+**Optional – own taskbar icon:** open `http://127.0.0.1:48217` in Edge once, choose **Apps → Install this site as an app**, then pin that app window to the taskbar.
 
 ---
 

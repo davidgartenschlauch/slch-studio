@@ -1,5 +1,6 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.3",
   "url": "https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio.exe",
-  "sig": "tjdzZMjmxS9Z+Rew6I1b0/lL3jmGleUAOcN55JekRWm8k31pOulzN05LHZMkO0z7FzlgygKhjYMq6ShaPhNiBA=="
+  "sig": "tEUdZGilWgpQzC8oeUqWLAj73hEJgZf6rFGPm5q3F2vLkL500xhH9yeGbXXtYvjo0sbtr5wcvIZOLQH71eqnDA==",
+  "notes": "Eigenes App-Fenster mit SLCH-Symbol, abgesichert mit Ersatzfenster."
 }
