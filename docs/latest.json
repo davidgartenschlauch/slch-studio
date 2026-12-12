@@ -1,6 +1,6 @@
 {
-  "version": "1.5.11",
+  "version": "1.5.19",
   "url": "https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio.exe",
-  "sig": "FU2ozf4Jzmnj+5GvK8WYGaGdgdgqnS/6bso1ORpq7oZw5si7BWZgebk5knwmuJBJzmWFH7+TyWQiuhkJCVHADw==",
-  "notes": "Texturen werden in 2048x2048 gespeichert; eigene Fensterleiste."
+  "sig": "nsC310wRal5U4hcry+QIV94B3aOEhaZ+yGpU2eV8BOC2DPFVu36eMx4CCPHxAYc1kBCx0F24UYlGPbtACDtaCQ==",
+  "notes": "Dateien mit freien Namen (z. B. Holster_...) werden beim Hochladen erkannt; Modelle mit nicht-Standard-Vertexpuffer lesbar."
 }
