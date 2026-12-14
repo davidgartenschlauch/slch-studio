@@ -1,6 +1,6 @@
 {
-  "version": "1.5.19",
+  "version": "1.6.2",
   "url": "https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio.exe",
-  "sig": "nsC310wRal5U4hcry+QIV94B3aOEhaZ+yGpU2eV8BOC2DPFVu36eMx4CCPHxAYc1kBCx0F24UYlGPbtACDtaCQ==",
-  "notes": "Dateien mit freien Namen (z. B. Holster_...) werden beim Hochladen erkannt; Modelle mit nicht-Standard-Vertexpuffer lesbar."
+  "sig": "cdwLA4ZytkqNndeYppZGFrhofX42AVi7NUwnMHd+Vg5KVWwOVHxXSarlNVROWMvVhBGuGYajRG4qB7BqiMBHAA==",
+  "notes": "Neu: Wolken-Designs (28 Stueck), Waffen-Datenbank mit eigenem Importer, Waffen-Skins mit Export fuer FiveM, korrekte Waffen-Texturen in der Vorschau, Endgueltig loeschen."
 }
