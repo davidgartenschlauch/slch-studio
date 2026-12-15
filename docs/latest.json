@@ -1,6 +1,6 @@
 {
-  "version": "1.6.2",
+  "version": "1.6.3",
   "url": "https://davidgartenschlauch.github.io/slch-studio/downloads/SLCH-Studio.exe",
-  "sig": "cdwLA4ZytkqNndeYppZGFrhofX42AVi7NUwnMHd+Vg5KVWwOVHxXSarlNVROWMvVhBGuGYajRG4qB7BqiMBHAA==",
-  "notes": "Neu: Wolken-Designs (28 Stueck), Waffen-Datenbank mit eigenem Importer, Waffen-Skins mit Export fuer FiveM, korrekte Waffen-Texturen in der Vorschau, Endgueltig loeschen."
+  "sig": "xUWcAm/8qkGZYqh5QSKiA0HPc3rruJnaVQpI7jYQFCpc2iSCwi5HtdHuJvci6QWeRmYBTXA6BvlhCLEno/yRAg==",
+  "notes": "Neu: Converter fuer Singleplayer-Autos und -Haeuser (dlc.rpf, ZIP, RAR) zu fertigen FiveM-Ressourcen. Online-Abgleich prueft jetzt die echten Dateien, Owner koennen Waffen hochladen."
 }
